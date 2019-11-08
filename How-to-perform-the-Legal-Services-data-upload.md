@@ -1,4 +1,4 @@
-Place the following files in the storage/legal_services/current_data/input folder, with these names:
+Place the following files in the ```storage/legal_services/current_data/input``` folder, with these names:
 
 * Suppliers.xlsx
 * lot1.xlsx
@@ -11,9 +11,9 @@ Run the following command:
 
 ```rake ls:data```
 
-Once completed, that will produce a file named data.json in the storage/legal_services/current_data/output folder.
+Once completed, that will produce a file named data.json in the ```storage/legal_services/current_data/output``` folder.
 
-Go to /legal-services/admin/uploads on the site you're trying to upload the data on
+Go to ```/legal-services/admin/uploads``` on the site you're trying to upload the data on
 
 Click on Create a new data upload
 
