@@ -1,5 +1,5 @@
-The calculations is basically two parts: 
-1> read the rates from an excel into the ,
+# The calculations is basically two parts: 
+STEP 1> read the rates from an excel into the ,
 SELECT  * FROM fm_rate_cards
 data field
 
@@ -11,19 +11,18 @@ and
 creates table , fm_rate_cards
 
 
-
-2> when the user wants a summary it is calculated.
+STEP 2> when the user wants a summary it is calculated.
 
 TO GENERATE SUMMARY
 
-http://localhost:3000/facilities-management/beta
+_http://localhost:3000/facilities-management/beta_
 
-http://localhost:3000/facilities-management/beta/summary?name=firstsearchanthony
+_http://localhost:3000/facilities-management/beta/summary?name=firstsearchanthony_
 
-click
-Continue
+_click_
+_Continue_
 
-Continue again
+_Continue again_
 
 when you select download + press Enter this code is called
 
