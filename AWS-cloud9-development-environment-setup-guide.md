@@ -1,4 +1,4 @@
-This guide is for setting up the crown-marketplace project on an AWS cloud9 environment.
+This guide is for setting up the crown-marketplace project in an AWS cloud9 environment.
 
 ### **Update Ruby Version**
 
