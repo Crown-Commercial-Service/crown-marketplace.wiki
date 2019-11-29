@@ -39,7 +39,7 @@ You can then do the following SQL commands to create the new role:
 
 `=# ALTER USER ubuntu WITH SUPERUSER;`
 
-Finally exit back to the main command line and run the following command:
+Finally exit back to the main command line (`exit`) and run the following command:
 
 `$ sudo apt-get install libpq-dev`
 
