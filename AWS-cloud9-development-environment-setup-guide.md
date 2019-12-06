@@ -74,6 +74,12 @@ Make sure they both execute correctly before continuing.
 
 ### Running the Project
 
+Before running the project do the following commands to create the database:
+
+`$ rake db:create`
+
+`$ rake db:migrate`
+
 You can now run the project using:
 
 `$ rails s`
