@@ -51,7 +51,7 @@ To install PhantomJS follow all the steps in this gist: https://gist.github.com/
 
 To install Yarn, run the following commands:
 
-`$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add –`
+`$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
 
 `$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee/etc/apt/sources.list.d/yarn.list`
 
