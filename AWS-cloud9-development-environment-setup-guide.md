@@ -49,13 +49,9 @@ To install PhantomJS follow all the steps in this gist: https://gist.github.com/
 
 ### Yarn
 
-To install Yarn, run the following commands:
+To install Yarn, follow the first two steps in this guide:
 
-`$ curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -`
-
-`$ echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee/etc/apt/sources.list.d/yarn.list`
-
-`$ sudo apt update && sudo apt install yarn`
+https://linuxize.com/post/how-to-install-yarn-on-ubuntu-18-04/
 
 ### Downloading and Initialising the Project
 
@@ -76,9 +72,9 @@ Make sure they both execute correctly before continuing.
 
 Before running the project do the following commands to create the database:
 
-`$ rake db:create`
+`$ rake db:setup`
 
-`$ rake db:migrate`
+`$ rake db:static`
 
 You can now run the project using:
 
