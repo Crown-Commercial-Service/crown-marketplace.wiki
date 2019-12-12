@@ -45,7 +45,9 @@ Finally exit back to the main command line (`exit`) and run the following comman
 
 ### PhantomJS
 
-To install PhantomJS follow all the steps in this gist: https://gist.github.com/julionc/7476620
+To install PhantomJS follow all the steps in this gist:
+
+https://gist.github.com/julionc/7476620
 
 ### Yarn
 
@@ -56,6 +58,7 @@ https://linuxize.com/post/how-to-install-yarn-on-ubuntu-18-04/
 ### Downloading and Initialising the Project
 
 You can now git clone the project into your environment using:
+
 `$ git clone https://github.com/Crown-Commercial-Service/crown-marketplace.git`
 
 You should have a Cognito account so you can login but to do so you need to make sure you add the “.env.local” file to your project directory.
