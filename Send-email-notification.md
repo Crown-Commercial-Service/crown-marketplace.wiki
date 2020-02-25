@@ -1,5 +1,5 @@
 
-This guide will help you to use send email notifications from within the application.
+## This guide will help you to use send email notifications from within the application.
 
 Specify template name each name is associated to a template id within the service
 
