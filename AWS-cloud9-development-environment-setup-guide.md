@@ -88,3 +88,8 @@ To view the application, click ‘Preview’ (next to run in the menu bar) and s
 To enter the facilities-management/beta you must copy the **full** URL into your browser and add /facilites-management/beta to the end.
 
 This should be all you need to do to get started and begin development.
+
+After logging into the repository, it is worthwhile to run the following commands:
+`git config --global user.name "YOUR_USERNAME"`
+`$ git config --global user.email YOUR_EMAIL`
+`git config --global credential.helper store`
