@@ -85,7 +85,7 @@ You can now run the project using:
 
 To view the application, click ‘Preview’ (next to run in the menu bar) and select ‘Preview Running Application’ from the drop-down menu.
 
-To enter the facilities-management/beta you must copy the **full** URL into your browser and add /facilites-management/beta to the end.
+To enter the facilities-management/beta you must copy the **full** URL into your browser and add /facilities-management/beta to the end.
 
 This should be all you need to do to get started and begin development.
 
