@@ -4,6 +4,8 @@ Before starting this process, both redis and sidekiq need to be running and can 
 
 ``` bundle exec sidekiq```
 
+You will also need to create ```storage/supply_teachers/current_data/output``` folder
+
 Place the following files in the ```storage/legal_services/current_data/input``` folder, with these names:
 
 * Suppliers.xlsx
