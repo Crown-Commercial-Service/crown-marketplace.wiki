@@ -1,3 +1,8 @@
+Before starting this process, both redis and sidekiq need to be running and can be done so by running the following commands:
+
+``` redis-server```
+
+``` bundle exec sidekiq```
 
 Place the following files in the ```storage/management_consultancy/current_data/input``` folder, with these names:
 
